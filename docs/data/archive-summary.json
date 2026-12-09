@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-08T06:15:18.1732830Z",
+  "run_at": "2026-12-09T06:17:53.1628549Z",
   "status": "ok",
   "source_url": "https://ix.cnn.io/data/truth-social/truth_archive.json",
-  "source_last_modified": "Tue, 08 Dec 2026 04:56:27 GMT",
+  "source_last_modified": "Wed, 09 Dec 2026 04:57:46 GMT",
   "profile_count": 1,
-  "total_posts": 38344,
-  "new_posts": 3,
+  "total_posts": 38362,
+  "new_posts": 18,
   "profiles": [
     {
       "input": "https://truthsocial.com/@realDonaldTrump",
@@ -13,10 +13,10 @@
       "username": "realDonaldTrump",
       "display_name": "Donald J. Trump",
       "status": "ok",
-      "total_posts": 38344,
-      "existing_posts": 38341,
-      "fetched_posts": 38344,
-      "new_posts": 3,
+      "total_posts": 38362,
+      "existing_posts": 38344,
+      "fetched_posts": 38362,
+      "new_posts": 18,
       "message": null
     }
   ]
